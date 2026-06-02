@@ -1,0 +1,2 @@
+# MEGA_SCPI_RELAY_Template
+MEGA_SCPI_RELAY_Template
